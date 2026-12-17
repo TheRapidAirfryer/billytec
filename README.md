@@ -25,8 +25,10 @@ Los estilos están en `css/site.css`, el JavaScript en `js/site.js` y las fotos 
 
 ## Ver en su computadora
 
+Necesita [Node.js](https://nodejs.org) (versión 18 o más reciente). No hay que instalar nada más.
+
 ```
-python3 -m http.server 8000
+npm run dev
 ```
 
-Luego abra http://localhost:8000.
+Luego abra http://localhost:3000. Para detenerlo, presione Ctrl + C.

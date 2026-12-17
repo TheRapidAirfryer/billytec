@@ -1,0 +1,9 @@
+{
+  "name": "billytec",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de Billytec",
+  "scripts": {
+    "dev": "node scripts/dev.mjs"
+  }
+}
