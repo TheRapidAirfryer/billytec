@@ -14,8 +14,9 @@ NAV = [('index.html', 'Inicio'), ('nosotros.html', 'Nosotros'), ('servicios.html
 TEL1, TEL2 = '3146-1119', '9655-6380'
 MAIL1, MAIL2 = 'ventasbillytec@hotmail.com', 'ventas@billytechn.com'
 ADDR = 'Colonia Smith, 10 calle, 8 avenida, N.° 967 N.E., San Pedro Sula, Cortés, Honduras'
-# Redes sociales: (nombre, enlace, ícono). Agregue Instagram cuando tenga el usuario.
+# Redes sociales: (nombre, enlace, ícono).
 SOCIAL = [
+    ('Instagram', 'https://www.instagram.com/billytec.hn/', 'ig'),
     ('Facebook', 'https://www.facebook.com/profile.php?id=61586225157748', 'fb'),
     ('TikTok', 'https://www.tiktok.com/@billytec.hn', 'tt'),
 ]
