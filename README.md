@@ -8,7 +8,7 @@ Es un sitio estático (HTML, CSS y un poco de JavaScript), sin dependencias. Se 
 
 - `index.html`: Inicio
 - `nosotros.html`: historia, misión, visión y valores
-- `servicios.html`: servicios y torno/fresado
+- `servicios.html`: servicios, diseños CNC y torno/fresado
 - `mecanizado.html`: mecanizado y CNC, maquinaria
 - `proyectos.html`: galería de trabajos con filtros
 - `contacto.html`: datos de contacto y formulario de cotización
