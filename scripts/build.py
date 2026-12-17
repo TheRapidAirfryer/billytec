@@ -14,6 +14,24 @@ NAV = [('index.html', 'Inicio'), ('nosotros.html', 'Nosotros'), ('servicios.html
 TEL1, TEL2 = '3146-1119', '9655-6380'
 MAIL1, MAIL2 = 'ventasbillytec@hotmail.com', 'ventas@billytechn.com'
 ADDR = 'Colonia Smith, 10 calle, 8 avenida, N.° 967 N.E., San Pedro Sula, Cortés, Honduras'
+# Redes sociales: (nombre, enlace, ícono). Agregue Instagram cuando tenga el usuario.
+SOCIAL = [
+    ('Facebook', 'https://www.facebook.com/profile.php?id=61586225157748', 'fb'),
+    ('TikTok', 'https://www.tiktok.com/@billytec.hn', 'tt'),
+]
+BRAND = {
+    'fb': '<path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/>',
+    'tt': '<path d="M16.6 3h-3v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.5a5.8 5.8 0 1 0 4.9 5.7V9a7 7 0 0 0 4.2 1.4V7.3A4.2 4.2 0 0 1 16.6 3z"/>',
+    'ig': '<path d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2z"/>',
+}
+
+
+def social(cls):
+    return f'<div class="{cls}">' + ''.join(
+        f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}" title="{n}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">{BRAND[k]}</svg></a>'
+        for n, u, k in SOCIAL) + '</div>'
+
+
 MAP = 'https://www.google.com/maps/search/?api=1&query=Colonia+Smith+10+calle+8+avenida+San+Pedro+Sula+Honduras'
 
 # Íconos de línea (24x24)
@@ -84,6 +102,7 @@ def page(fn, title, desc, body):
 <span class="addr">{icon('pin')}Colonia Smith, San Pedro Sula, Cortés</span>
 <span>{icon('phone')}{tel(TEL1)} · {tel(TEL2)}</span>
 <span>{icon('mail')}<a href="mailto:{MAIL1}">{MAIL1}</a></span>
+{social('soc')}
 </div></div>
 <header><div class="in">
 <a class="logo" href="index.html"><img src="img/logo.png" alt="Billytec" width="520" height="280"></a>
@@ -97,13 +116,15 @@ def page(fn, title, desc, body):
 <div>
 <a class="flogo" href="index.html"><img src="img/logo.png" alt="Billytec" width="520" height="280"></a>
 <p>Servicios técnicos de mantenimiento industrial. Soluciones técnicas y mecánicas desde 2020, con mano de obra 100% hondureña.</p>
+<h3 style="margin:22px 0 12px">Síganos</h3>
+{social('soc big')}
 </div>
 <div><h3>Páginas</h3><ul>{''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in NAV)}</ul></div>
 <div><h3>Contacto</h3><ul>
 <li>Celular: {tel(TEL1)}</li><li>Oficina: {tel(TEL2)}</li>
 <li><a href="mailto:{MAIL1}">{MAIL1}</a></li><li><a href="mailto:{MAIL2}">{MAIL2}</a></li>
 <li>{ADDR}</li></ul></div>
-<div class="base"><span>© Billytec. Todos los derechos reservados.</span><span>RTN 05051994006518</span></div>
+<div class="base"><span>© Billytec. Todos los derechos reservados.</span><span>San Pedro Sula, Honduras</span></div>
 </div></footer>
 <script src="js/site.js"></script>
 </body>
