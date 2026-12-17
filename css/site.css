@@ -254,3 +254,11 @@ footer .flogo{background:#fff;border-radius:6px;padding:12px 16px;display:inline
 footer .flogo img{height:50px;width:auto}
 footer .base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:22px;margin-top:8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
 @media(max-width:800px){footer .in{grid-template-columns:minmax(0,1fr)}}
+
+/* redes sociales */
+.soc{display:flex;gap:8px;align-items:center}
+.soc a{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#dfe8f6;background:rgba(255,255,255,.08)}
+.soc a:hover{background:var(--blue);color:#fff}
+.soc svg{width:15px;height:15px}
+.soc.big a{width:44px;height:44px}
+.soc.big svg{width:20px;height:20px}
