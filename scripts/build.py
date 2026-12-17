@@ -334,7 +334,7 @@ page('nosotros.html', 'Nosotros | Billytec',
 <div><b>Hoy</b><p>Mantenimiento industrial, mecanizado, piezas en CNC y estructuras en hierro y acero inoxidable.</p></div>
 </div></div></section>
 
-<section class="band alt"><div class="in">
+<section class="band blue"><div class="in">
 <div class="mv">
 <div><h2>Misión</h2><p>Ofrecer soluciones técnicas y mecánicas de la mejor calidad en todos nuestros productos y servicios, diseñados de acuerdo a sus medidas y funcionales.</p></div>
 <div><h2>Visión</h2><p>Proporcionar las mejores soluciones técnicas y mecánicas, creando en nuestros clientes seguridad y satisfacción, con una respuesta rápida a sus problemas.</p></div>
@@ -380,7 +380,7 @@ page('servicios.html', 'Servicios | Billytec',
 <div class="head"><div><span class="kicker">Diseños en CNC</span><h2>Para negocios y hogares</h2></div></div>
 <div class="minis">{''.join(mini_block(*s) for s in no_p)}</div>
 </div></section>
-<section class="band" id="torno"><div class="in">{LATHE_BOX}</div></section>
+<section class="band blue" id="torno"><div class="in">{LATHE_BOX}</div></section>
 {CTA}''')
 
 # ================= MECANIZADO Y CNC =================
@@ -407,7 +407,7 @@ page('mecanizado.html', 'Mecanizado y CNC | Billytec',
 <div class="frame">{img('engranes', 'Engranajes y piezas fabricadas en CNC')}</div>
 </div></section>
 
-<section class="band alt"><div class="in">
+<section class="band blue"><div class="in">
 <div class="head"><div><span class="kicker">Maquinaria</span><h2>Nuestro equipo</h2></div>
 <p class="lead">En el área de mecanizado industrial trabajamos en fresadora y torno, convencionales y CNC.</p></div>
 <div class="mach">{''.join(f'<figure>{img(n, t)}<figcaption>{t}</figcaption></figure>' for n, t in MACH)}</div>
@@ -423,7 +423,7 @@ page('mecanizado.html', 'Mecanizado y CNC | Billytec',
 </div>
 </div></section>
 
-<section class="band alt" id="torno"><div class="in">{LATHE_BOX}</div></section>
+<section class="band blue" id="torno"><div class="in">{LATHE_BOX}</div></section>
 {CTA}''')
 
 # ================= PROYECTOS =================
