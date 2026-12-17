@@ -27,13 +27,20 @@ if(lb){
   addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 }
 
-// formulario de contacto: abre el correo con el mensaje listo
+// formulario de contacto: abre WhatsApp con el mensaje listo
 const f=$('#cf');
 f?.addEventListener('submit',e=>{
   e.preventDefault();
-  const d=new FormData(f);
-  const body=`Nombre: ${d.get('nombre')}\nTeléfono: ${d.get('telefono')}\nCorreo: ${d.get('correo')}\nServicio: ${d.get('servicio')}\n\n${d.get('mensaje')}`;
-  location.href=`mailto:ventasbillytec@hotmail.com?subject=${encodeURIComponent('Cotización: '+d.get('servicio'))}&body=${encodeURIComponent(body)}`;
-  $('#fmsg').textContent='Se abrió su aplicación de correo con el mensaje listo. Si no se abrió, escríbanos a ventasbillytec@hotmail.com o llámenos al 3146-1119.';
+  const d=new FormData(f),c=d.get('correo'),t=d.get('telefono');
+  const msg=`Hola Billytec, quisiera una cotización.
+
+Nombre: ${d.get('nombre')}${t?`
+Teléfono: ${t}`:''}${c?`
+Correo: ${c}`:''}
+Servicio: ${d.get('servicio')}
+
+${d.get('mensaje')}`;
+  window.open(`https://wa.me/50431461119?text=${encodeURIComponent(msg)}`,'_blank','noopener');
+  $('#fmsg').textContent='Se abrió WhatsApp con su mensaje. Si no se abrió, escríbanos al 3146-1119.';
 });
 }

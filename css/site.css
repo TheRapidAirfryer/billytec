@@ -260,3 +260,4 @@ select{appearance:none;-webkit-appearance:none;padding-right:44px;background:var
 input:focus,textarea:focus,select:focus{border-color:var(--blue);outline:3px solid rgba(11,92,196,.15);outline-offset:0}
 form .btn{width:100%;min-height:54px;font-size:17px}
 .cinfo p a{font-size:15px}
+.btn svg{width:20px;height:20px;flex:none}

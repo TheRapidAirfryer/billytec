@@ -33,6 +33,17 @@ def social(cls):
         for n, u, k in SOCIAL) + '</div>'
 
 
+WA_NUM = '50431461119'  # WhatsApp (celular 3146-1119)
+
+
+def wa(text='Hola Billytec, quisiera solicitar una cotización.'):
+    from urllib.parse import quote
+    return f'https://wa.me/{WA_NUM}?text={quote(text)}'
+
+
+WA_ATTR = 'target="_blank" rel="noopener"'
+WA_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>'
+
 MAP = 'https://www.google.com/maps/search/?api=1&query=Colonia+Smith+10+calle+8+avenida+San+Pedro+Sula+Honduras'
 
 # Íconos de línea (24x24)
@@ -82,7 +93,7 @@ def img(n, alt, eager=False):
 
 def page(fn, title, desc, body):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == fn else ""}>{t}</a>'
-                    for h, t in NAV if h != 'contacto.html')
+                    for h, t in NAV)
     cur = ' aria-current=page' if fn == 'contacto.html' else ''
     doc = f'''<!DOCTYPE html>
 <html lang="es">
@@ -102,7 +113,7 @@ def page(fn, title, desc, body):
 <header><div class="in">
 <a class="logo" href="index.html"><img src="img/logo.png" alt="Billytec" width="520" height="280"></a>
 <button id="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav">{icon('menu', 2.2)}</button>
-<nav id="nav">{links}<a class="btn" href="contacto.html"{cur}>Solicitar cotización</a></nav>
+<nav id="nav">{links}<a class="btn" href="{wa()}" {WA_ATTR}>{WA_SVG}Solicitar cotización</a></nav>
 </div></header>
 <main>
 {body}
@@ -139,7 +150,7 @@ def pagehead(photo, crumb, h1, lead):
 
 CTA = f'''<section class="band cta"><div class="in">
 <div><h2>¿Tiene un proyecto o una pieza que fabricar?</h2><p>Cuéntenos qué necesita y le preparamos una cotización a su medida.</p></div>
-<div class="acts"><a class="btn w" href="contacto.html">Solicitar cotización</a><a class="btn o" href="tel:+50431461119">{icon('phone')}{TEL1}</a></div>
+<div class="acts"><a class="btn w" href="{wa()}" {WA_ATTR}>{WA_SVG}Solicitar cotización</a><a class="btn o" href="tel:+50431461119">{icon('phone')}{TEL1}</a></div>
 </div></section>'''
 
 WHY = f'''<div class="why">
@@ -251,7 +262,7 @@ page('index.html', 'Billytec | Servicios técnicos de mantenimiento industrial',
 <span class="kicker">Servicios técnicos de mantenimiento industrial</span>
 <h1>Soluciones técnicas y mecánicas para la industria</h1>
 <p class="lead">Mantenimiento de equipos industriales, mecanizado, piezas en CNC y estructuras metálicas en hierro y acero inoxidable. Trabajos de calidad y garantizados, a pequeña o gran escala.</p>
-<div class="acts"><a class="btn" href="contacto.html">Solicitar cotización</a><a class="btn o" href="servicios.html">Ver servicios</a></div>
+<div class="acts"><a class="btn" href="{wa()}" {WA_ATTR}>{WA_SVG}Solicitar cotización</a><a class="btn o" href="servicios.html">Ver servicios</a></div>
 </div></section>
 <div class="stats"><div class="in">
 <div><b>+5 años</b><span>de experiencia</span></div>
@@ -352,7 +363,7 @@ def svc_block(k, t, p, i, d, items):
     lst = '<ul class="ticks">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'
     return (f'<div class="svc" id="{k}"><div class="split"><div class="frame">{img(p, t)}</div>'
             f'<div><span class="kicker">Servicio</span><h2>{t}</h2><p class="lead">{d}</p>{lst}'
-            f'<div class="acts"><a class="btn" href="contacto.html">Cotizar este servicio</a></div></div></div></div>')
+            f'<div class="acts"><a class="btn" href="{wa("Hola Billytec, quisiera una cotización de: " + t)}" {WA_ATTR}>{WA_SVG}Cotizar este servicio</a></div></div></div></div>')
 
 
 def mini_block(k, t, p, i, d, items):
@@ -455,7 +466,7 @@ page('contacto.html', 'Contacto | Billytec',
 <div>
 <span class="kicker">Cotización</span>
 <h2>Solicite una cotización</h2>
-<p class="lead">Complete el formulario y se abrirá su correo con el mensaje listo para enviar a Billytec.</p>
+<p class="lead">Complete el formulario y se abrirá WhatsApp con su mensaje listo para enviar a Billytec.</p>
 <p>Si prefiere, llámenos al celular {tel(TEL1)} o a la oficina al {tel(TEL2)}.</p>
 <ul class="ticks"><li>Respuesta rápida</li><li>Trabajos de calidad y garantizados</li><li>A pequeña o gran escala</li></ul>
 <div class="boss"><p>Gerente y propietario</p><b>Ing. Willian Noe López Castellanos</b></div>
@@ -463,10 +474,10 @@ page('contacto.html', 'Contacto | Billytec',
 <form id="cf">
 <div class="row2"><label>Nombre<input id="nombre" name="nombre" required autocomplete="name"></label>
 <label>Teléfono<input id="telefono" name="telefono" type="tel" autocomplete="tel"></label></div>
-<label>Correo electrónico<input id="correo" name="correo" type="email" autocomplete="email"></label>
+<label>Correo electrónico (opcional)<input id="correo" name="correo" type="email" autocomplete="email"></label>
 <label>Servicio<select id="servicio" name="servicio">{opts}</select></label>
 <label>Mensaje<textarea id="mensaje" name="mensaje" required placeholder="Describa la pieza o el trabajo, medidas y cantidad"></textarea></label>
-<button class="btn" type="submit">Enviar solicitud</button>
+<button class="btn" type="submit">{WA_SVG}Enviar por WhatsApp</button>
 <p class="note" id="fmsg" role="status"></p>
 </form>
 </div></section>''')
