@@ -99,12 +99,6 @@ def page(fn, title, desc, body):
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="top"><div class="in">
-<span class="addr">{icon('pin')}Colonia Smith, San Pedro Sula, Cortés</span>
-<span>{icon('phone')}{tel(TEL1)} · {tel(TEL2)}</span>
-<span>{icon('mail')}<a href="mailto:{MAIL1}">{MAIL1}</a></span>
-{social('soc')}
-</div></div>
 <header><div class="in">
 <a class="logo" href="index.html"><img src="img/logo.png" alt="Billytec" width="520" height="280"></a>
 <button id="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav">{icon('menu', 2.2)}</button>
