@@ -329,7 +329,6 @@ page('nosotros.html', 'Nosotros | Billytec',
 <p>Billytec nació para prestar servicios a equipos industriales. Nos constituimos como empresa el 20 de noviembre de 2020 e iniciamos operaciones en 2021.</p>
 <p>Con el tiempo ampliamos nuestro rubro a la fabricación de piezas industriales, puertas, portones, verjas y pérgolas en diseños CNC, y a la fabricación de estructuras metálicas en hierro y acero inoxidable.</p>
 <p>Nuestros servicios están enfocados en la empresa industrial, el comercio, los negocios, los emprendedores, las residencias y en productos finales para el hogar.</p>
-<div class="boss"><p>Gerente y propietario</p><b>Ing. Willian Noe López Castellanos</b></div>
 </div>
 <div class="frame">{img('torno', 'Torno en el taller de Billytec')}<div class="badge"><b>100%</b><span>mano de obra hondureña</span></div></div>
 </div>
@@ -469,7 +468,6 @@ page('contacto.html', 'Contacto | Billytec',
 <p class="lead">Complete el formulario y se abrirá WhatsApp con su mensaje listo para enviar a Billytec.</p>
 <p>Si prefiere, llámenos al celular {tel(TEL1)} o a la oficina al {tel(TEL2)}.</p>
 <ul class="ticks"><li>Respuesta rápida</li><li>Trabajos de calidad y garantizados</li><li>A pequeña o gran escala</li></ul>
-<div class="boss"><p>Gerente y propietario</p><b>Ing. Willian Noe López Castellanos</b></div>
 </div>
 <form id="cf">
 <div class="row2"><label>Nombre<input id="nombre" name="nombre" required autocomplete="name"></label>
