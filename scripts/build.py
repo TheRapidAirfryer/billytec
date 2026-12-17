@@ -103,7 +103,7 @@ def page(fn, title, desc, body):
 <li>Celular: {tel(TEL1)}</li><li>Oficina: {tel(TEL2)}</li>
 <li><a href="mailto:{MAIL1}">{MAIL1}</a></li><li><a href="mailto:{MAIL2}">{MAIL2}</a></li>
 <li>{ADDR}</li></ul></div>
-<div class="base"><span>© Billytec. Todos los derechos reservados.</span><span>RTN 05051994006518</span></div>
+<div class="base"><span>© Billytec. Todos los derechos reservados.</span><span>San Pedro Sula, Honduras</span></div>
 </div></footer>
 <script src="js/site.js"></script>
 </body>
