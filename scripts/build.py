@@ -129,7 +129,8 @@ def page(fn, title, desc, body):
 <div><h3>Contacto</h3><ul>
 <li>Celular: {tel(TEL1)}</li><li>Oficina: {tel(TEL2)}</li>
 <li><a href="mailto:{MAIL1}">{MAIL1}</a></li><li><a href="mailto:{MAIL2}">{MAIL2}</a></li>
-<li>{ADDR}</li></ul></div>
+<li>{ADDR}</li>
+<li>Lunes a viernes: 8:00 a.m. a 6:00 p.m.<br>Sábado: 8:00 a.m. a 3:00 p.m.</li></ul></div>
 <div class="base"><span>© Billytec. Todos los derechos reservados.</span><span>San Pedro Sula, Honduras</span></div>
 </div></footer>
 <script src="js/site.js"></script>
@@ -457,7 +458,7 @@ page('contacto.html', 'Contacto | Billytec',
 <div><span class="ico">{icon('phone')}</span><h3>Teléfonos</h3><p>Celular: {tel(TEL1)}</p><p>Oficina: {tel(TEL2)}</p></div>
 <div><span class="ico">{icon('mail')}</span><h3>Correo</h3><p><a href="mailto:{MAIL1}">{MAIL1}</a></p><p><a href="mailto:{MAIL2}">{MAIL2}</a></p></div>
 <div><span class="ico">{icon('pin')}</span><h3>Dirección</h3><p>{ADDR}</p><p><a href="{MAP}" target="_blank" rel="noopener">Ver en Google Maps</a></p></div>
-<div><span class="ico">{icon('clock')}</span><h3>Horario</h3><p><span class="pend">Pendiente de confirmar</span></p></div>
+<div><span class="ico">{icon('clock')}</span><h3>Horario</h3><p>Lunes a viernes: 8:00 a.m. a 6:00 p.m.</p><p>Sábado: 8:00 a.m. a 3:00 p.m.</p></div>
 </div>
 </div></section>
 
